@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm Bakhodir Israilov 👋
 
-<!--
-**Bakha-i/Bakha-i** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems & Backend Developer focused on **C++**, **Python**, **Linux**, and **Cybersecurity**.
 
-Here are some ideas to get you started:
+- **Languages & Tools:** C++, Qt, Python, Java, MySQL, Linux, Git, CMake
+- **Focus Areas:** Desktop applications, backend automation, and Linux security utilities
+- **Certification:** Cybersecurity course at ONESEC (May 2026)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Projects
+- **[Interactive Quiz App](https://github.com/Bakha-i)** — Desktop quiz game in C++/Qt with an in-game economy, rank progression (`operator++`), and shop system.
+- **[Frank AI Assistant](https://github.com/Bakha-i)** — Asynchronous personal Telegram bot (Python, `aiogram`, OpenAI API, Gmail & iCloud Calendar integrations).
+- **[Student Registration System](https://github.com/Bakha-i)** — Course registration desktop application built with C++ and Qt Widgets.
+
+📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/bakhodir-israilov) ·
