@@ -8,7 +8,6 @@ Systems & Backend Developer focused on **C++**, **Python**, **Linux**, and **Cyb
 
 ### Featured Projects
 - **[Interactive Quiz App](https://github.com/Bakha-i/Interactive-Quiz-App)** — Desktop quiz game in C++/Qt with an in-game economy, rank progression (`operator++`), and shop system.
-- **[Frank AI Assistant](https://github.com/Bakha-i)** — Asynchronous personal Telegram bot (Python, `aiogram`, OpenAI API, Gmail & iCloud Calendar integrations).
-- **[Student Registration System](https://github.com/Bakha-i)** — Course registration desktop application built with C++ and Qt Widgets.
+- **[Frank AI Assistant](https://github.com/Bakha-i/Frank-AI-Assistant)** — Asynchronous personal Telegram bot (Python, `aiogram`, OpenAI API, Gmail & iCloud Calendar integrations).
 
 📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/bakhodir-israilov)
